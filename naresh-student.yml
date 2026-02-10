@@ -1,0 +1,9 @@
+apiVersion: school.com/v1
+kind: Student
+metadata:
+  name: naresh
+spec:
+  name: Naresh
+  age: 10
+  grade: A
+
